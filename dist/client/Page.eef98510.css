@@ -1,0 +1,16 @@
+html {
+  color-scheme: light dark;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-family: system-ui;
+  display: flex;
+}
+
+form {
+  flex-direction: column;
+  align-items: start;
+  gap: 8px;
+  display: flex;
+}
+/*# sourceMappingURL=Page.eef98510.css.map */
